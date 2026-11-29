@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795958536024,
+  "savedAt": 1795958720160,
   "groups": [
     {
       "id": "g05",
@@ -7221,6 +7221,25 @@
       "cycleWeek": "2026-11-23",
       "startedAt": "11/25",
       "progressBefore": 0
+    },
+    {
+      "id": 1069,
+      "title": "【用户权限bug】iam账号重复的问题具体原因？（定清）",
+      "detail": "",
+      "day": "11/29",
+      "endDay": "11/29",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "11/29",
+      "startedAt": null,
+      "progress": 0,
+      "order": 3930,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1795958720154
     }
   ],
   "notes": {},

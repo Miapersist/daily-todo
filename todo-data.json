@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795944481675,
+  "savedAt": 1795947086996,
   "groups": [
     {
       "id": "g05",
@@ -4553,16 +4553,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "11/27",
       "createdAt": "10/26",
       "startedAt": "11/20",
-      "progress": 50,
+      "progress": 100,
       "order": 2790,
       "groupId": "g03",
-      "status": "doing",
+      "status": "done",
       "_selected": false,
-      "updatedAt": 1795071466621
+      "updatedAt": 1795947086985,
+      "completedNote": "已和慧芬核对，并且待定内容对方已确认会跟其他部门沟通",
+      "progressBefore": 50
     },
     {
       "id": 942,

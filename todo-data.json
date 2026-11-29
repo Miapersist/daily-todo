@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795958040678,
+  "savedAt": 1795958109742,
   "groups": [
     {
       "id": "g05",
@@ -7106,6 +7106,25 @@
       "groupId": "g03",
       "status": "todo",
       "updatedAt": 1795958040674
+    },
+    {
+      "id": 1065,
+      "title": "先跟俊铭沟通下是否需要我来承接一部分他的支援问题，然后再跟董海涛沟通",
+      "detail": "",
+      "day": "11/29",
+      "endDay": "11/29",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "11/29",
+      "startedAt": null,
+      "progress": 0,
+      "order": 3890,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1795958109735
     }
   ],
   "notes": {},

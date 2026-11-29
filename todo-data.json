@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795958492165,
+  "savedAt": 1795958526468,
   "groups": [
     {
       "id": "g05",
@@ -7199,13 +7199,13 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "11/25",
       "createdAt": "11/29",
-      "progress": 0,
+      "progress": 100,
       "order": 3920,
-      "status": "todo",
-      "updatedAt": 1795958492148,
+      "status": "done",
+      "updatedAt": 1795958526464,
       "groupId": "g07",
       "endDay": null,
       "cycleSkip": {
@@ -7216,9 +7216,11 @@
         "flex": 0
       },
       "id": 1068,
-      "completedNote": null,
+      "completedNote": "羽毛球",
       "cycleFrom": 979,
-      "cycleWeek": "2026-11-23"
+      "cycleWeek": "2026-11-23",
+      "startedAt": "11/25",
+      "progressBefore": 0
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795958526468,
+  "savedAt": 1795958536024,
   "groups": [
     {
       "id": "g05",
@@ -173,26 +173,6 @@
       "area": "工作"
     },
     {
-      "id": "g15",
-      "name": "投资学习",
-      "pri": "中",
-      "note": "",
-      "type": "生活",
-      "collapsed": false,
-      "noReport": true,
-      "updatedAt": 1794849807170,
-      "goal": "",
-      "doneDef": "",
-      "due": "",
-      "blocker": "",
-      "freq": 0,
-      "mode": "p",
-      "slots": [],
-      "completions": [],
-      "kind": "area",
-      "area": "投资"
-    },
-    {
       "id": "g16a",
       "name": "daily-todo",
       "pri": "中",
@@ -211,6 +191,26 @@
       "completions": [],
       "updatedAt": 1795140995658,
       "noReport": true
+    },
+    {
+      "id": "g15",
+      "name": "投资学习",
+      "pri": "中",
+      "note": "",
+      "type": "生活",
+      "collapsed": false,
+      "noReport": true,
+      "updatedAt": 1794849807170,
+      "goal": "",
+      "doneDef": "",
+      "due": "",
+      "blocker": "",
+      "freq": 0,
+      "mode": "p",
+      "slots": [],
+      "completions": [],
+      "kind": "area",
+      "area": "投资"
     },
     {
       "id": "g16b",

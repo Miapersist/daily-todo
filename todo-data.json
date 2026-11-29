@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795958109742,
+  "savedAt": 1795958325013,
   "groups": [
     {
       "id": "g05",
@@ -4417,18 +4417,20 @@
       "priority": "高",
       "type": "工作",
       "blocking": "报表等开发完页面",
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "11/29",
       "createdAt": "10/22",
-      "startedAt": null,
-      "progress": 60,
+      "startedAt": "10/22",
+      "progress": 100,
       "order": 2710,
       "groupId": "g03",
-      "status": "block",
+      "status": "done",
       "_selected": false,
-      "updatedAt": 1795071486470,
+      "updatedAt": 1795958325003,
       "blocked_by": "研发",
-      "focusDate": "11/18"
+      "focusDate": "11/18",
+      "completedNote": "跑了个自动化搞定",
+      "progressBefore": 60
     },
     {
       "id": 935,

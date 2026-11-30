@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796038620215,
+  "savedAt": 1796038723280,
   "groups": [
     {
       "id": "g05",
@@ -7360,6 +7360,25 @@
       "updatedAt": 1796024797915,
       "completedNote": "生产环境已查出原因，是用户没有发起定价导致的",
       "progressBefore": 0
+    },
+    {
+      "id": 1074,
+      "title": "跟研发过showcase，还有用户登录统计、导出中心（全量视图）、车型零件关系需详细测试；",
+      "detail": "",
+      "day": "11/30",
+      "endDay": "11/30",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "11/30",
+      "startedAt": null,
+      "progress": 0,
+      "order": 3970,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796038723272
     }
   ],
   "notes": {},

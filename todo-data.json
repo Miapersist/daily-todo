@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796038252263,
+  "savedAt": 1796038281021,
   "groups": [
     {
       "id": "g05",
@@ -5450,18 +5450,20 @@
       "endDay": "11/18",
       "priority": "中",
       "type": "工作",
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "11/30",
       "createdAt": "11/13",
       "startedAt": "11/13",
-      "progress": 80,
+      "progress": 100,
       "order": 3240,
       "groupId": "g03",
-      "status": "block",
-      "updatedAt": 1796003942638,
+      "status": "done",
+      "updatedAt": 1796038281013,
       "focusDate": "11/17",
       "blocking": "成本领域需确认",
-      "blocked_by": "慧芬or敏周"
+      "blocked_by": "慧芬or敏周",
+      "completedNote": "确认都是采购的科室即可",
+      "progressBefore": 80
     },
     {
       "id": 987,

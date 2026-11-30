@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796024797925,
+  "savedAt": 1796038234202,
   "groups": [
     {
       "id": "g05",
@@ -4947,9 +4947,9 @@
       "order": 2990,
       "groupId": "g03",
       "status": "block",
-      "updatedAt": 1796003966421,
+      "updatedAt": 1796038234180,
       "focusDate": "11/18",
-      "blocking": "等开发提供全部showcase"
+      "blocking": "等开发提供最后一个showcase"
     },
     {
       "id": 962,

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796000517634,
+  "savedAt": 1796000525926,
   "groups": [
     {
       "id": "g05",
@@ -7324,7 +7324,16 @@
       "order": 3950,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1796000517609
+      "updatedAt": 1796000525916,
+      "cycle": {
+        "freq": "week",
+        "mode": "days",
+        "weekdays": [
+          4
+        ],
+        "n": 1,
+        "monthDays": []
+      }
     }
   ],
   "notes": {},

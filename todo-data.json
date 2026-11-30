@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796003930928,
+  "savedAt": 1796003938460,
   "groups": [
     {
       "id": "g05",
@@ -5455,9 +5455,10 @@
       "order": 3240,
       "groupId": "g03",
       "status": "block",
-      "updatedAt": 1796003930921,
+      "updatedAt": 1796003938452,
       "focusDate": "11/17",
-      "blocking": "成本领域需确认"
+      "blocking": "成本领域需确认",
+      "blocked_by": "慧芬or"
     },
     {
       "id": 987,

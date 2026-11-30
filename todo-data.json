@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796038245931,
+  "savedAt": 1796038248880,
   "groups": [
     {
       "id": "g05",
@@ -4943,11 +4943,11 @@
       "completedAt": null,
       "createdAt": "10/30",
       "startedAt": "10/30",
-      "progress": 60,
+      "progress": 80,
       "order": 2990,
       "groupId": "g03",
       "status": "block",
-      "updatedAt": 1796038245925,
+      "updatedAt": 1796038248875,
       "focusDate": "11/18",
       "blocking": "等开发提供最后一个showcase",
       "blocked_by": "元智"

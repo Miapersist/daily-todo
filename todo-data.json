@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1795998651979,
+  "savedAt": 1796000517634,
   "groups": [
     {
       "id": "g05",
@@ -7306,6 +7306,25 @@
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-11-30"
+    },
+    {
+      "id": 1072,
+      "title": "用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "11/30",
+      "endDay": "11/30",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "11/30",
+      "startedAt": null,
+      "progress": 0,
+      "order": 3950,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796000517609
     }
   ],
   "notes": {},

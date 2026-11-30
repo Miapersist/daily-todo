@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796004336783,
+  "savedAt": 1796015970585,
   "groups": [
     {
       "id": "g05",
@@ -7334,6 +7334,25 @@
         "n": 1,
         "monthDays": []
       }
+    },
+    {
+      "id": 1073,
+      "title": "埃安kdbom目前没有数据的原因（中午2点前查）",
+      "detail": "",
+      "day": "11/30",
+      "endDay": "11/30",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "11/30",
+      "startedAt": null,
+      "progress": 0,
+      "order": 3960,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796015970567
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796003920302,
+  "savedAt": 1796003922292,
   "groups": [
     {
       "id": "g05",
@@ -5454,11 +5454,10 @@
       "progress": 80,
       "order": 3240,
       "groupId": "g03",
-      "status": "block",
-      "updatedAt": 1796003919258,
+      "status": "doing",
+      "updatedAt": 1796003921677,
       "focusDate": "11/17",
-      "blocked_by": "李彦琦",
-      "blocking": "测试没来得及处理"
+      "blocked_by": "李彦琦"
     },
     {
       "id": 987,

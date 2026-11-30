@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796038739672,
+  "savedAt": 1796038741630,
   "groups": [
     {
       "id": "g05",
@@ -7374,11 +7374,11 @@
       "completedAt": null,
       "createdAt": "11/30",
       "startedAt": null,
-      "progress": 0,
+      "progress": 50,
       "order": 3970,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1796038739664
+      "updatedAt": 1796038741627
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796003922292,
+  "savedAt": 1796003924489,
   "groups": [
     {
       "id": "g05",
@@ -5455,9 +5455,8 @@
       "order": 3240,
       "groupId": "g03",
       "status": "doing",
-      "updatedAt": 1796003921677,
-      "focusDate": "11/17",
-      "blocked_by": "李彦琦"
+      "updatedAt": 1796003922772,
+      "focusDate": "11/17"
     },
     {
       "id": 987,

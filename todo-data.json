@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796003924489,
+  "savedAt": 1796003930928,
   "groups": [
     {
       "id": "g05",
@@ -5454,9 +5454,10 @@
       "progress": 80,
       "order": 3240,
       "groupId": "g03",
-      "status": "doing",
-      "updatedAt": 1796003922772,
-      "focusDate": "11/17"
+      "status": "block",
+      "updatedAt": 1796003930921,
+      "focusDate": "11/17",
+      "blocking": "成本领域需确认"
     },
     {
       "id": 987,

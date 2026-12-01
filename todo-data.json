@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796112981729,
+  "savedAt": 1796113008246,
   "groups": [
     {
       "id": "g05",
@@ -7105,16 +7105,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/1",
       "createdAt": "11/29",
-      "startedAt": null,
-      "progress": 50,
+      "startedAt": "11/29",
+      "progress": 100,
       "order": 3880,
       "groupId": "g03",
-      "status": "todo",
-      "updatedAt": 1796087490949,
-      "focusDate": "12/1"
+      "status": "done",
+      "updatedAt": 1796113008240,
+      "focusDate": "12/1",
+      "completedNote": "已确认完毕，整理输出优化需求和bug内容",
+      "progressBefore": 50
     },
     {
       "id": 1065,

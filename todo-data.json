@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796087498789,
+  "savedAt": 1796087500621,
   "groups": [
     {
       "id": "g05",
@@ -5991,8 +5991,7 @@
       "order": 3510,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1795018794217,
-      "focusDate": "11/10",
+      "updatedAt": 1796087500318,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",

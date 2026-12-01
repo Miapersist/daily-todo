@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796105729419,
+  "savedAt": 1796112981729,
   "groups": [
     {
       "id": "g05",
@@ -7238,16 +7238,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": "等研发经理查明原因",
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/1",
       "createdAt": "11/29",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "11/29",
+      "progress": 100,
       "order": 3930,
       "groupId": "g03",
-      "status": "block",
-      "updatedAt": 1796038620208,
-      "blocked_by": "定清"
+      "status": "done",
+      "updatedAt": 1796112981712,
+      "blocked_by": "定清",
+      "completedNote": "已同步情况，定清说跟iam沟通看看具体问题",
+      "progressBefore": 0
     },
     {
       "title": "周一对车型变革项目、迭代项目、一体化项目更新周报、课题、进度、会议纪要更新",

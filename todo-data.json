@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796054442402,
+  "savedAt": 1796087490968,
   "groups": [
     {
       "id": "g05",
@@ -7119,7 +7119,8 @@
       "order": 3880,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1796024761980
+      "updatedAt": 1796087490949,
+      "focusDate": "12/1"
     },
     {
       "id": 1065,
@@ -7397,6 +7398,34 @@
       "groupId": "g03",
       "status": "todo",
       "updatedAt": 1796040030975
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/1",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/1",
+      "progress": 0,
+      "order": 3990,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796054442458,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [
+          "11/17"
+        ],
+        "flex": 0
+      },
+      "id": 1076,
+      "completedNote": null,
+      "cycleFrom": 983,
+      "cycleWeek": "2026-11-30"
     }
   ],
   "notes": {},

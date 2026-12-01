@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796105704449,
+  "savedAt": 1796105714641,
   "groups": [
     {
       "id": "g05",
@@ -7440,6 +7440,25 @@
       "groupId": "g03",
       "status": "todo",
       "updatedAt": 1796105704441
+    },
+    {
+      "id": 1078,
+      "title": "价格审批单 BPM 复测（暂估价、正式价）",
+      "detail": "",
+      "day": "12/1",
+      "endDay": "12/1",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/1",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4010,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796105714630
     }
   ],
   "notes": {},

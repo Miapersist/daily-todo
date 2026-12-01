@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796105687564,
+  "savedAt": 1796105704449,
   "groups": [
     {
       "id": "g05",
@@ -7425,7 +7425,7 @@
     {
       "id": 1077,
       "title": "【跟进开发】上次价格取值KD",
-      "detail": "",
+      "detail": "李政",
       "day": "12/1",
       "endDay": "12/1",
       "priority": "中",
@@ -7439,7 +7439,7 @@
       "order": 4000,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1796105687527
+      "updatedAt": 1796105704441
     }
   ],
   "notes": {},

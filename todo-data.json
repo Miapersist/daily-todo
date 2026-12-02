@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796141740941,
+  "savedAt": 1796188554235,
   "groups": [
     {
       "id": "g05",
@@ -7492,6 +7492,25 @@
       "completedNote": null,
       "cycleFrom": 980,
       "cycleWeek": "2026-11-30"
+    },
+    {
+      "id": 1080,
+      "title": "开始做html的简历",
+      "detail": "",
+      "day": "12/2",
+      "endDay": "12/2",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/2",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4030,
+      "groupId": "g12",
+      "status": "todo",
+      "updatedAt": 1796188554216
     }
   ],
   "notes": {},

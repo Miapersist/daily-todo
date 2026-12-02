@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796188554235,
+  "savedAt": 1796202395985,
   "groups": [
     {
       "id": "g05",
@@ -7384,7 +7384,7 @@
       "id": 1075,
       "title": "报表验收",
       "detail": "",
-      "day": "11/30",
+      "day": "12/3",
       "endDay": "12/4",
       "priority": "中",
       "type": "工作",
@@ -7397,7 +7397,7 @@
       "order": 3980,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1796040030975
+      "updatedAt": 1796202395969
     },
     {
       "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",

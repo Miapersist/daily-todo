@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796203939621,
+  "savedAt": 1796203961693,
   "groups": [
     {
       "id": "g05",
@@ -7129,16 +7129,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/2",
       "createdAt": "11/29",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "11/29",
+      "progress": 100,
       "order": 3890,
       "groupId": "g10",
-      "status": "todo",
-      "updatedAt": 1796087596527,
-      "focusDate": "12/1"
+      "status": "done",
+      "updatedAt": 1796203961683,
+      "focusDate": "12/1",
+      "completedNote": "沟通完了 据说是项目没钱了",
+      "progressBefore": 0
     },
     {
       "title": "运动（引体向上从0突破1）",

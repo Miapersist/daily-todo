@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796289933653,
+  "savedAt": 1796289950232,
   "groups": [
     {
       "id": "g05",
@@ -5569,7 +5569,7 @@
     {
       "id": 992,
       "title": "【跟进测试】报表基本研发完毕，跟进情况",
-      "detail": "已更新buglist",
+      "detail": "已更新客户关注的buglist，1204研发拉回沟通",
       "day": "11/16",
       "endDay": "11/27",
       "priority": "中",
@@ -5582,7 +5582,7 @@
       "order": 3300,
       "groupId": "g03",
       "status": "doing",
-      "updatedAt": 1796289933648
+      "updatedAt": 1796289950229
     },
     {
       "id": 993,

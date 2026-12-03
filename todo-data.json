@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796227347536,
+  "savedAt": 1796262700759,
   "groups": [
     {
       "id": "g05",
@@ -7484,7 +7484,7 @@
       "order": 4020,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1796141739204,
+      "updatedAt": 1796227347656,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",
@@ -7494,7 +7494,9 @@
       "id": 1079,
       "completedNote": null,
       "cycleFrom": 980,
-      "cycleWeek": "2026-11-30"
+      "cycleWeek": "2026-11-30",
+      "cycleMissed": true,
+      "missedWeek": "2026-11-30"
     },
     {
       "id": 1080,
@@ -7534,6 +7536,78 @@
       "status": "todo",
       "updatedAt": 1796203939613,
       "focusDate": "12/2"
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/3",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/3",
+      "progress": 0,
+      "order": 4050,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796227347656,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [
+          "11/17"
+        ],
+        "flex": 0
+      },
+      "id": 1082,
+      "completedNote": null,
+      "cycleFrom": 983,
+      "cycleWeek": "2026-11-30"
+    },
+    {
+      "title": "每周四中午前把用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/3",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/3",
+      "progress": 0,
+      "order": 4050,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1796227347656,
+      "id": 1083,
+      "completedNote": null,
+      "cycleFrom": 1016,
+      "cycleWeek": "2026-11-30"
+    },
+    {
+      "title": "用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/3",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": true,
+      "completedAt": "12/2",
+      "createdAt": "12/3",
+      "progress": 100,
+      "order": 4050,
+      "groupId": "g03",
+      "status": "done",
+      "updatedAt": 1796262700737,
+      "id": 1084,
+      "completedNote": null,
+      "cycleFrom": 1072,
+      "cycleWeek": "2026-11-30",
+      "startedAt": "12/3",
+      "progressBefore": 0
     }
   ],
   "notes": {},

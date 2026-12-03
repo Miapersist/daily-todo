@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796289950232,
+  "savedAt": 1796290013525,
   "groups": [
     {
       "id": "g05",
@@ -7372,15 +7372,17 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/3",
       "createdAt": "11/30",
-      "startedAt": null,
-      "progress": 50,
+      "startedAt": "11/30",
+      "progress": 100,
       "order": 3970,
       "groupId": "g03",
-      "status": "todo",
-      "updatedAt": 1796038741627
+      "status": "done",
+      "updatedAt": 1796290013517,
+      "completedNote": "任务重复",
+      "progressBefore": 50
     },
     {
       "id": 1075,

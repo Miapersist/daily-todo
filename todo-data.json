@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796289880695,
+  "savedAt": 1796289902422,
   "groups": [
     {
       "id": "g05",
@@ -4945,9 +4945,9 @@
       "order": 2990,
       "groupId": "g03",
       "status": "block",
-      "updatedAt": 1796038248875,
+      "updatedAt": 1796289902416,
       "focusDate": "11/18",
-      "blocking": "等开发提供最后一个showcase",
+      "blocking": "等开发提供最后一个showcase（1203导出功能有bug）",
       "blocked_by": "元智"
     },
     {

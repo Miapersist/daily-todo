@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796262751585,
+  "savedAt": 1796289880695,
   "groups": [
     {
       "id": "g05",
@@ -7608,6 +7608,25 @@
       "cycleWeek": "2026-11-30",
       "startedAt": "12/3",
       "progressBefore": 0
+    },
+    {
+      "id": 1085,
+      "title": "角色编码维护到权限2表内",
+      "detail": "",
+      "day": "12/3",
+      "endDay": "12/3",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/3",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4060,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796289880676
     }
   ],
   "notes": {},

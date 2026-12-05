@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796401183288,
+  "savedAt": 1796486966611,
   "groups": [
     {
       "id": "g05",
@@ -4368,7 +4368,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "",
-      "day": "12/5",
+      "day": "12/6",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4380,9 +4380,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1796401183249,
+      "updatedAt": 1796486966475,
       "loop": true,
-      "loopDate": "12/5",
+      "loopDate": "12/6",
       "completedNote": null
     },
     {
@@ -4524,7 +4524,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/5",
+      "day": "12/6",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4536,9 +4536,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1796401183249,
+      "updatedAt": 1796486966475,
       "loop": true,
-      "loopDate": "12/5",
+      "loopDate": "12/6",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4909,7 +4909,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/5",
+      "day": "12/6",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4920,9 +4920,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1796401183249,
+      "updatedAt": 1796486966475,
       "loop": true,
-      "loopDate": "12/5",
+      "loopDate": "12/6",
       "completedNote": null,
       "loopLog": [
         "11/24"
@@ -7632,6 +7632,32 @@
       "groupId": "g03",
       "status": "todo",
       "updatedAt": 1796289880676
+    },
+    {
+      "title": "做健身记录工具（目的：引体向上破1）",
+      "detail": "4.训练方式不对，一直在低效率重复 •只吊杆（悬垂）：能练握力，但练不到向心拉动（往上拉的动作） • 弹力带引体高度太高：太省力，没刺激到接近极限的拉力 • 反向划船练太少：反向划船是引体前置王牌动作，很多人跳过 •动作幅度不全：只练半程，没练到从悬垂到下巴过杆完整发力",
+      "day": "12/5",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/5",
+      "progress": 0,
+      "order": 4070,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796401183342,
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [],
+        "flex": 1
+      },
+      "id": 1086,
+      "completedNote": null,
+      "cycleFrom": 980,
+      "cycleWeek": "2026-11-30"
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796574427104,
+  "savedAt": 1796605333678,
   "groups": [
     {
       "id": "g05",
@@ -6419,15 +6419,17 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "11/29",
       "createdAt": "11/23",
       "startedAt": "11/23",
-      "progress": 0,
+      "progress": 100,
       "order": 3680,
       "groupId": "g16c",
-      "status": "doing",
-      "updatedAt": 1795424615332
+      "status": "done",
+      "updatedAt": 1796605333664,
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "id": 1033,
@@ -7270,7 +7272,7 @@
       "progress": 0,
       "order": 3940,
       "_selected": false,
-      "updatedAt": 1795968053486,
+      "updatedAt": 1796574427167,
       "completedNote": null,
       "endDay": null,
       "weekdays": [
@@ -7283,7 +7285,9 @@
       },
       "id": 1070,
       "cycleFrom": 748,
-      "cycleWeek": "2026-11-30"
+      "cycleWeek": "2026-11-30",
+      "cycleMissed": true,
+      "missedWeek": "2026-11-30"
     },
     {
       "title": "运动（引体向上从0突破1）",
@@ -7298,7 +7302,7 @@
       "progress": 0,
       "order": 3940,
       "status": "todo",
-      "updatedAt": 1795968053486,
+      "updatedAt": 1796574427167,
       "groupId": "g07",
       "endDay": null,
       "cycleSkip": {
@@ -7311,7 +7315,9 @@
       "id": 1071,
       "completedNote": null,
       "cycleFrom": 979,
-      "cycleWeek": "2026-11-30"
+      "cycleWeek": "2026-11-30",
+      "cycleMissed": true,
+      "missedWeek": "2026-11-30"
     },
     {
       "id": 1072,
@@ -7606,13 +7612,14 @@
       "order": 4050,
       "groupId": "g03",
       "status": "done",
-      "updatedAt": 1796262700737,
+      "updatedAt": 1796574427167,
       "id": 1084,
       "completedNote": null,
       "cycleFrom": 1072,
       "cycleWeek": "2026-11-30",
       "startedAt": "12/3",
-      "progressBefore": 0
+      "progressBefore": 0,
+      "cycleClosed": true
     },
     {
       "id": 1085,
@@ -7660,6 +7667,64 @@
       "cycleWeek": "2026-11-30",
       "cycleMissed": true,
       "missedWeek": "2026-11-30"
+    },
+    {
+      "title": "周一对车型变革项目、迭代项目、一体化项目更新周报、课题、进度、会议纪要更新",
+      "detail": "（相关在线文档链接集中更新置顶）\n【金山文档 | WPS云文档】 26年零采一体化迭代优化项目GPM周报(在线持续更新)\nhttps://www.kdocs.cn/l/cuwb2SrnODYF\n【金山文档 | WPS云文档】 26年零采一体化迭代优化项目管理\nhttps://www.kdocs.cn/l/cm12qyp4RCh3\n\n【金山文档 | WPS云文档】 车型物料成本管理变革项目管理\nhttps://www.kdocs.cn/l/cf2rzM0lraOs\n\n【金山文档 | WPS云文档】 测试计划表\nhttps://www.kdocs.cn/l/cmBXDWVr7BLX\n\n【金山文档 | WPS云文档】 零采一体化测试数据结果\nhttps://www.kdocs.cn/l/ce6sT6LoWPyY",
+      "day": null,
+      "priority": "低",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/7",
+      "status": "todo",
+      "groupId": "g10",
+      "progress": 0,
+      "order": 4080,
+      "_selected": false,
+      "updatedAt": 1796574427167,
+      "completedNote": null,
+      "endDay": null,
+      "weekdays": [
+        1
+      ],
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [],
+        "flex": 1
+      },
+      "id": 1087,
+      "cycleFrom": 748,
+      "cycleWeek": "2026-12-07"
+    },
+    {
+      "title": "运动（引体向上从0突破1）",
+      "detail": "羽毛球1次/引体向上12*4+居家运动项目3次/健身房1-2次\n重要目标：1、引体向上3个，当前悬吊最长53秒",
+      "day": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/7",
+      "progress": 0,
+      "order": 4080,
+      "status": "todo",
+      "updatedAt": 1796574427167,
+      "groupId": "g07",
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-23",
+        "days": [
+          "11/23"
+        ],
+        "flex": 0
+      },
+      "id": 1088,
+      "completedNote": null,
+      "cycleFrom": 979,
+      "cycleWeek": "2026-12-07"
     }
   ],
   "notes": {},

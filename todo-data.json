@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796634815998,
+  "savedAt": 1796635060289,
   "groups": [
     {
       "id": "g05",
@@ -7734,6 +7734,25 @@
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-07"
+    },
+    {
+      "id": 1089,
+      "title": "发日报",
+      "detail": "",
+      "day": "12/7",
+      "endDay": "12/7",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/7",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4090,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1796635060273
     }
   ],
   "notes": {},

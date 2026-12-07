@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796605333678,
+  "savedAt": 1796606328499,
   "groups": [
     {
       "id": "g05",
@@ -7533,16 +7533,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/3",
       "createdAt": "12/2",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "12/3",
+      "progress": 100,
       "order": 4040,
       "groupId": "g10",
-      "status": "todo",
-      "updatedAt": 1796203939613,
-      "focusDate": "12/2"
+      "status": "done",
+      "updatedAt": 1796606328490,
+      "focusDate": "12/2",
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",

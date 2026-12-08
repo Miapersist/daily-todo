@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796689917890,
+  "savedAt": 1796689923236,
   "groups": [
     {
       "id": "g05",
@@ -5290,14 +5290,14 @@
       "progress": 25,
       "order": 3170,
       "status": "doing",
-      "updatedAt": 1796689917880,
+      "updatedAt": 1796689923231,
       "groupId": "g07",
       "endDay": null,
       "cycle": {
         "freq": "week",
         "mode": "n",
         "weekdays": [],
-        "n": 3,
+        "n": 7,
         "monthDays": []
       },
       "cycleSkip": {

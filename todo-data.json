@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796719678010,
+  "savedAt": 1796719695694,
   "groups": [
     {
       "id": "g05",
@@ -7895,12 +7895,12 @@
       "completed": false,
       "completedAt": null,
       "createdAt": "12/8",
-      "startedAt": null,
+      "startedAt": "12/8",
       "progress": 0,
       "order": 4140,
       "groupId": "g16c",
-      "status": "todo",
-      "updatedAt": 1796719678006,
+      "status": "doing",
+      "updatedAt": 1796719695689,
       "completedNote": null,
       "progressBefore": 0,
       "focusDate": "12/8"

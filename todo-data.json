@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796721714878,
+  "savedAt": 1796721742941,
   "groups": [
     {
       "id": "g05",
@@ -5405,7 +5405,7 @@
       "order": 3210,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1794850022936,
+      "updatedAt": 1796721742934,
       "cycle": {
         "freq": "week",
         "mode": "days",
@@ -5417,9 +5417,9 @@
         "monthDays": []
       },
       "cycleSkip": {
-        "week": "2026-11-16",
+        "week": "2026-12-07",
         "days": [
-          "11/17"
+          "12/8"
         ],
         "flex": 0
       }
@@ -7771,34 +7771,6 @@
       "updatedAt": 1796635060273
     },
     {
-      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
-      "detail": "",
-      "day": "12/8",
-      "endDay": null,
-      "priority": "中",
-      "type": "个人",
-      "blocking": null,
-      "completed": false,
-      "completedAt": null,
-      "createdAt": "12/8",
-      "progress": 0,
-      "order": 4100,
-      "groupId": "g05",
-      "status": "todo",
-      "updatedAt": 1796661605685,
-      "cycleSkip": {
-        "week": "2026-11-16",
-        "days": [
-          "11/17"
-        ],
-        "flex": 0
-      },
-      "id": 1090,
-      "completedNote": null,
-      "cycleFrom": 983,
-      "cycleWeek": "2026-12-07"
-    },
-    {
       "title": "运动（引体向上从0突破1）",
       "detail": "羽毛球1次/引体向上12*4+居家运动项目3次/健身房1-2次\n重要目标：1、引体向上3个，当前悬吊最长53秒",
       "day": null,
@@ -8467,6 +8439,13 @@
     {
       "id": "g16",
       "at": 1794849350237
+    },
+    {
+      "id": 1090,
+      "at": 1796721742935,
+      "why": "感觉太硬核了受众面小",
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "groupId": "g05"
     }
   ],
   "aiLog": [

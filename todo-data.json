@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796710676725,
+  "savedAt": 1796710683252,
   "groups": [
     {
       "id": "g05",
@@ -10,7 +10,7 @@
       "collapsed": false,
       "noReport": true,
       "type": "生活",
-      "updatedAt": 1795512005347,
+      "updatedAt": 1796710683241,
       "goal": "",
       "doneDef": "",
       "due": "",
@@ -28,7 +28,8 @@
         "2026-11-17 00:41",
         "2026-11-17 00:41",
         "2026-11-20 11:44",
-        "2026-11-24 17:20"
+        "2026-11-24 17:20",
+        "2026-12-08 14:18"
       ],
       "kind": "area",
       "area": "副业"
@@ -7880,15 +7881,17 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/8",
       "createdAt": "12/8",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "12/8",
+      "progress": 100,
       "order": 4140,
       "groupId": "g05",
-      "status": "todo",
-      "updatedAt": 1796710676704
+      "status": "done",
+      "updatedAt": 1796710683241,
+      "completedNote": null,
+      "progressBefore": 0
     }
   ],
   "notes": {},

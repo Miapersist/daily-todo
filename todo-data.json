@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796719024794,
+  "savedAt": 1796719483291,
   "groups": [
     {
       "id": "g05",
@@ -6021,11 +6021,11 @@
       "completedAt": null,
       "createdAt": "11/18",
       "startedAt": "12/1",
-      "progress": 10,
+      "progress": 30,
       "order": 3530,
       "groupId": "g03",
       "status": "doing",
-      "updatedAt": 1795140663052,
+      "updatedAt": 1796719483275,
       "focusDate": "11/20"
     },
     {

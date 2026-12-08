@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796715484946,
+  "savedAt": 1796715488913,
   "groups": [
     {
       "id": "g05",
@@ -7004,16 +7004,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": "业务没空",
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/8",
       "createdAt": "11/27",
       "startedAt": "11/27",
-      "progress": 90,
+      "progress": 100,
       "order": 3830,
       "groupId": "g03",
-      "status": "block",
-      "updatedAt": 1796715484920,
-      "blocked_by": "王国军"
+      "status": "done",
+      "updatedAt": 1796715488813,
+      "blocked_by": "王国军",
+      "completedNote": null,
+      "progressBefore": 90
     },
     {
       "id": 1060,

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796689880600,
+  "savedAt": 1796689897671,
   "groups": [
     {
       "id": "g05",
@@ -7790,13 +7790,13 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/4",
       "createdAt": "12/8",
-      "progress": 0,
+      "progress": 100,
       "order": 4110,
-      "status": "todo",
-      "updatedAt": 1796689880597,
+      "status": "done",
+      "updatedAt": 1796689897663,
       "groupId": "g07",
       "endDay": null,
       "cycleSkip": {
@@ -7807,6 +7807,36 @@
         "flex": 0
       },
       "id": 1091,
+      "completedNote": null,
+      "cycleFrom": 979,
+      "cycleWeek": "2026-12-07",
+      "startedAt": "12/4",
+      "progressBefore": 0
+    },
+    {
+      "title": "运动（引体向上从0突破1）",
+      "detail": "羽毛球1次/引体向上12*4+居家运动项目3次/健身房1-2次\n重要目标：1、引体向上3个，当前悬吊最长53秒",
+      "day": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/8",
+      "progress": 0,
+      "order": 4120,
+      "status": "todo",
+      "updatedAt": 1796689897663,
+      "groupId": "g07",
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-23",
+        "days": [
+          "11/23"
+        ],
+        "flex": 0
+      },
+      "id": 1092,
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-07"

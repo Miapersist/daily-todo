@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796719695694,
+  "savedAt": 1796721714878,
   "groups": [
     {
       "id": "g05",
@@ -10,7 +10,7 @@
       "collapsed": false,
       "noReport": true,
       "type": "生活",
-      "updatedAt": 1796719678006,
+      "updatedAt": 1796721714866,
       "goal": "",
       "doneDef": "",
       "due": "",
@@ -28,7 +28,8 @@
         "2026-11-17 00:41",
         "2026-11-17 00:41",
         "2026-11-20 11:44",
-        "2026-11-24 17:20"
+        "2026-11-24 17:20",
+        "2026-12-08 17:21"
       ],
       "kind": "area",
       "area": "副业"
@@ -5951,15 +5952,17 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/8",
       "createdAt": "11/17",
       "startedAt": "11/21",
-      "progress": 0,
+      "progress": 100,
       "order": 3490,
       "groupId": "g05",
-      "status": "doing",
-      "updatedAt": 1796087495082
+      "status": "done",
+      "updatedAt": 1796721714866,
+      "completedNote": "以开启workbuddy项目来控制",
+      "progressBefore": 0
     },
     {
       "id": 1012,

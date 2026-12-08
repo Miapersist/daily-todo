@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796700526885,
+  "savedAt": 1796710676725,
   "groups": [
     {
       "id": "g05",
@@ -7870,6 +7870,25 @@
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-07"
+    },
+    {
+      "id": 1094,
+      "title": "完成多人工作台原型规划，同步给彭哥，暂时结案",
+      "detail": "",
+      "day": "12/8",
+      "endDay": "12/8",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/8",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4140,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796710676704
     }
   ],
   "notes": {},

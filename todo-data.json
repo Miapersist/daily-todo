@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796722113765,
+  "savedAt": 1796775824022,
   "groups": [
     {
       "id": "g05",
@@ -4369,7 +4369,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "1207开会确认各个开发的最终完成时间（除去子文部分12.14，其余开发12.11）",
-      "day": "12/8",
+      "day": "12/9",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4378,14 +4378,13 @@
       "createdAt": "10/21",
       "progress": 0,
       "groupId": "g03",
-      "status": "doing",
+      "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1796713833246,
+      "updatedAt": 1796746319469,
       "loop": true,
-      "loopDate": "12/8",
-      "completedNote": null,
-      "startedAt": "12/8"
+      "loopDate": "12/9",
+      "completedNote": null
     },
     {
       "id": 932,
@@ -4526,7 +4525,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/8",
+      "day": "12/9",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4538,9 +4537,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1796661605453,
+      "updatedAt": 1796746319469,
       "loop": true,
-      "loopDate": "12/8",
+      "loopDate": "12/9",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4911,7 +4910,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/8",
+      "day": "12/9",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4922,9 +4921,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1796661605453,
+      "updatedAt": 1796746319469,
       "loop": true,
-      "loopDate": "12/8",
+      "loopDate": "12/9",
       "completedNote": null,
       "loopLog": [
         "11/24"
@@ -7843,7 +7842,7 @@
       "progress": 0,
       "order": 4130,
       "status": "doing",
-      "updatedAt": 1796721985060,
+      "updatedAt": 1796746319640,
       "groupId": "g07",
       "endDay": "12/8",
       "cycleSkip": {
@@ -7857,7 +7856,9 @@
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-07",
-      "startedAt": "12/8"
+      "startedAt": "12/8",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-07"
     },
     {
       "id": 1094,
@@ -8056,6 +8057,60 @@
       "updatedAt": 1796719678006,
       "completedNote": null,
       "progressBefore": 0
+    },
+    {
+      "title": "运动（引体向上从0突破1）",
+      "detail": "羽毛球1次/引体向上12*4+居家运动项目3次/健身房1-2次\n重要目标：1、引体向上3个，当前悬吊最长53秒",
+      "day": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/9",
+      "progress": 0,
+      "order": 4230,
+      "status": "todo",
+      "updatedAt": 1796746319640,
+      "groupId": "g07",
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-23",
+        "days": [
+          "11/23"
+        ],
+        "flex": 0
+      },
+      "id": 1103,
+      "completedNote": null,
+      "cycleFrom": 979,
+      "cycleWeek": "2026-12-07"
+    },
+    {
+      "title": "做健身记录工具（目的：引体向上破1）",
+      "detail": "4.训练方式不对，一直在低效率重复 •只吊杆（悬垂）：能练握力，但练不到向心拉动（往上拉的动作） • 弹力带引体高度太高：太省力，没刺激到接近极限的拉力 • 反向划船练太少：反向划船是引体前置王牌动作，很多人跳过 •动作幅度不全：只练半程，没练到从悬垂到下巴过杆完整发力",
+      "day": "12/9",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/9",
+      "progress": 0,
+      "order": 4230,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796746319640,
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [],
+        "flex": 1
+      },
+      "id": 1104,
+      "completedNote": null,
+      "cycleFrom": 980,
+      "cycleWeek": "2026-12-07"
     }
   ],
   "notes": {},

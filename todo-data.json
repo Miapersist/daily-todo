@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796872740900,
+  "savedAt": 1796872747696,
   "groups": [
     {
       "id": "g05",
@@ -8150,18 +8150,20 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/10",
       "createdAt": "12/10",
-      "progress": 0,
+      "progress": 100,
       "order": 4240,
       "groupId": "g10",
-      "status": "todo",
-      "updatedAt": 1796833794706,
+      "status": "done",
+      "updatedAt": 1796872747689,
       "id": 1106,
       "completedNote": null,
       "cycleFrom": 1016,
-      "cycleWeek": "2026-12-07"
+      "cycleWeek": "2026-12-07",
+      "startedAt": "12/10",
+      "progressBefore": 0
     },
     {
       "title": "用户权限进度发给项目经理 红梅",

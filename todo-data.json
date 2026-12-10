@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796872747696,
+  "savedAt": 1796872762598,
   "groups": [
     {
       "id": "g05",
@@ -8173,18 +8173,20 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/10",
       "createdAt": "12/10",
-      "progress": 0,
+      "progress": 100,
       "order": 4240,
       "groupId": "g03",
-      "status": "todo",
-      "updatedAt": 1796833794706,
+      "status": "done",
+      "updatedAt": 1796872762590,
       "id": 1107,
       "completedNote": null,
       "cycleFrom": 1072,
-      "cycleWeek": "2026-12-07"
+      "cycleWeek": "2026-12-07",
+      "startedAt": "12/10",
+      "progressBefore": 0
     },
     {
       "id": 1108,

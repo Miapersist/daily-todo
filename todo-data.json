@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796808516886,
+  "savedAt": 1796862067341,
   "groups": [
     {
       "id": "g05",
@@ -4369,7 +4369,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "1207开会确认各个开发的最终完成时间（除去子文部分12.14，其余开发12.11）",
-      "day": "12/9",
+      "day": "12/10",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4381,9 +4381,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1796746319469,
+      "updatedAt": 1796833794265,
       "loop": true,
-      "loopDate": "12/9",
+      "loopDate": "12/10",
       "completedNote": null
     },
     {
@@ -4525,7 +4525,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/9",
+      "day": "12/10",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4537,9 +4537,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1796746319469,
+      "updatedAt": 1796833794265,
       "loop": true,
-      "loopDate": "12/9",
+      "loopDate": "12/10",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4910,7 +4910,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/9",
+      "day": "12/10",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4921,9 +4921,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1796746319469,
+      "updatedAt": 1796833794265,
       "loop": true,
-      "loopDate": "12/9",
+      "loopDate": "12/10",
       "completedNote": null,
       "loopLog": [
         "11/24"
@@ -8100,7 +8100,7 @@
       "order": 4230,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1796746319640,
+      "updatedAt": 1796833794706,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",
@@ -8110,6 +8110,78 @@
       "id": 1104,
       "completedNote": null,
       "cycleFrom": 980,
+      "cycleWeek": "2026-12-07",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-07"
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/10",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/10",
+      "progress": 0,
+      "order": 4240,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1796833794706,
+      "cycleSkip": {
+        "week": "2026-12-07",
+        "days": [
+          "12/8"
+        ],
+        "flex": 0
+      },
+      "id": 1105,
+      "completedNote": null,
+      "cycleFrom": 983,
+      "cycleWeek": "2026-12-07"
+    },
+    {
+      "title": "每周四中午前把用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/10",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/10",
+      "progress": 0,
+      "order": 4240,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1796833794706,
+      "id": 1106,
+      "completedNote": null,
+      "cycleFrom": 1016,
+      "cycleWeek": "2026-12-07"
+    },
+    {
+      "title": "用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/10",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/10",
+      "progress": 0,
+      "order": 4240,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796833794706,
+      "id": 1107,
+      "completedNote": null,
+      "cycleFrom": 1072,
       "cycleWeek": "2026-12-07"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796862067341,
+  "savedAt": 1796872730718,
   "groups": [
     {
       "id": "g05",
@@ -8183,6 +8183,25 @@
       "completedNote": null,
       "cycleFrom": 1072,
       "cycleWeek": "2026-12-07"
+    },
+    {
+      "id": 1108,
+      "title": "是否可以摸一下已有采购侧的业务流",
+      "detail": "",
+      "day": "12/10",
+      "endDay": "12/10",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/10",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4250,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1796872730699
     }
   ],
   "notes": {},

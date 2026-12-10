@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1796872762598,
+  "savedAt": 1796880634332,
   "groups": [
     {
       "id": "g05",
@@ -8206,6 +8206,25 @@
       "groupId": "g10",
       "status": "todo",
       "updatedAt": 1796872740893
+    },
+    {
+      "id": 1109,
+      "title": "跟测试聊天，发现讲需求或原型的时候缺少了数据链流转的描述，割裂开了让人不好理解",
+      "detail": "",
+      "day": "12/10",
+      "endDay": "12/10",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/10",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4260,
+      "groupId": "g12",
+      "status": "todo",
+      "updatedAt": 1796880217556
     }
   ],
   "notes": {},

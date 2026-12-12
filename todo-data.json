@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797067728484,
+  "savedAt": 1797091248155,
   "groups": [
     {
       "id": "g05",
@@ -4369,7 +4369,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "1207开会确认各个开发的最终完成时间（除去子文部分12.14，其余开发12.11）",
-      "day": "12/12",
+      "day": "12/13",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4381,9 +4381,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1797004848520,
+      "updatedAt": 1797091248087,
       "loop": true,
-      "loopDate": "12/12",
+      "loopDate": "12/13",
       "completedNote": null
     },
     {
@@ -4525,7 +4525,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/12",
+      "day": "12/13",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4537,9 +4537,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1797004848520,
+      "updatedAt": 1797091248087,
       "loop": true,
-      "loopDate": "12/12",
+      "loopDate": "12/13",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4910,7 +4910,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/12",
+      "day": "12/13",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4921,9 +4921,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1797004848520,
+      "updatedAt": 1797091248087,
       "loop": true,
-      "loopDate": "12/12",
+      "loopDate": "12/13",
       "completedNote": null,
       "loopLog": [
         "11/24"

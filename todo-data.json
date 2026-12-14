@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797230103430,
+  "savedAt": 1797236649279,
   "groups": [
     {
       "id": "g05",
@@ -8517,6 +8517,25 @@
       "groupId": "g08",
       "status": "todo",
       "updatedAt": 1797230067302
+    },
+    {
+      "id": 1123,
+      "title": "投递20-30个高匹配岗位。 获得2-3次有效沟通。 至少完成1次面试练习。",
+      "detail": "",
+      "day": "12/14",
+      "endDay": "12/14",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/14",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4310,
+      "groupId": "g12",
+      "status": "todo",
+      "updatedAt": 1797236649267
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797230067316,
+  "savedAt": 1797230099971,
   "groups": [
     {
       "id": "g05",
@@ -8480,7 +8480,7 @@
     {
       "id": 1121,
       "title": "研究下国外的ai充值",
-      "detail": "",
+      "detail": "gpt plus 20刀一个月，感觉最适配个人使用的场景",
       "day": "12/14",
       "endDay": "12/14",
       "priority": "中",
@@ -8494,7 +8494,7 @@
       "order": 4290,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1797228146102
+      "updatedAt": 1797230099961
     },
     {
       "id": 1122,

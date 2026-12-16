@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797406563335,
+  "savedAt": 1797406583608,
   "groups": [
     {
       "id": "g05",
@@ -8654,6 +8654,25 @@
       "groupId": "g03",
       "status": "todo",
       "updatedAt": 1797392316751
+    },
+    {
+      "id": 1129,
+      "title": "2027年的财务目标和对应的策略&开销分成确定",
+      "detail": "",
+      "day": "12/16",
+      "endDay": "12/16",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/16",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4370,
+      "groupId": "g06",
+      "status": "todo",
+      "updatedAt": 1797406583599
     }
   ],
   "notes": {},

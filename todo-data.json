@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797392283988,
+  "savedAt": 1797392292926,
   "groups": [
     {
       "id": "g05",
@@ -4369,7 +4369,7 @@
     {
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
-      "detail": "1207开会确认各个开发的最终完成时间（除去子文部分12.14，其余开发12.11）",
+      "detail": "",
       "day": "12/16",
       "priority": "中",
       "type": "工作",
@@ -4382,7 +4382,7 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1797350411258,
+      "updatedAt": 1797392292917,
       "loop": true,
       "loopDate": "12/16",
       "completedNote": null

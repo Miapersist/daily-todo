@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797392292926,
+  "savedAt": 1797392316761,
   "groups": [
     {
       "id": "g05",
@@ -8635,6 +8635,25 @@
       "completedNote": null,
       "cycleFrom": 980,
       "cycleWeek": "2026-12-14"
+    },
+    {
+      "id": 1128,
+      "title": "整理财务和采购的权限配置要求，同步旧的8个页面权限情况",
+      "detail": "",
+      "day": "12/16",
+      "endDay": "12/16",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/16",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4360,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1797392316751
     }
   ],
   "notes": {},

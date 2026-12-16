@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797350411404,
+  "savedAt": 1797392269354,
   "groups": [
     {
       "id": "g05",
@@ -8546,16 +8546,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/15",
       "createdAt": "12/14",
       "startedAt": "12/14",
-      "progress": 0,
+      "progress": 100,
       "order": 4320,
       "groupId": "g03",
-      "status": "doing",
-      "updatedAt": 1797299261566,
-      "focusDate": "12/15"
+      "status": "done",
+      "updatedAt": 1797392269334,
+      "focusDate": "12/15",
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
@@ -8572,7 +8574,7 @@
       "order": 4330,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1797264017031,
+      "updatedAt": 1797350411573,
       "cycleSkip": {
         "week": "2026-12-07",
         "days": [
@@ -8583,7 +8585,9 @@
       "id": 1125,
       "completedNote": null,
       "cycleFrom": 983,
-      "cycleWeek": "2026-12-14"
+      "cycleWeek": "2026-12-14",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-14"
     },
     {
       "id": 1126,
@@ -8603,6 +8607,32 @@
       "groupId": "g08",
       "status": "todo",
       "updatedAt": 1797299013841
+    },
+    {
+      "title": "做健身记录工具（目的：引体向上破1）",
+      "detail": "4.训练方式不对，一直在低效率重复 •只吊杆（悬垂）：能练握力，但练不到向心拉动（往上拉的动作） • 弹力带引体高度太高：太省力，没刺激到接近极限的拉力 • 反向划船练太少：反向划船是引体前置王牌动作，很多人跳过 •动作幅度不全：只练半程，没练到从悬垂到下巴过杆完整发力",
+      "day": "12/16",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/16",
+      "progress": 0,
+      "order": 4350,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1797350411573,
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [],
+        "flex": 1
+      },
+      "id": 1127,
+      "completedNote": null,
+      "cycleFrom": 980,
+      "cycleWeek": "2026-12-14"
     }
   ],
   "notes": {},

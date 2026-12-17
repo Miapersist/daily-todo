@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797493033725,
+  "savedAt": 1797493052464,
   "groups": [
     {
       "id": "g05",
@@ -4917,21 +4917,23 @@
       "priority": "低",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/17",
       "createdAt": "10/30",
-      "progress": 0,
+      "progress": 100,
       "order": 2980,
       "groupId": "g15",
-      "status": "todo",
-      "updatedAt": 1797436864594,
+      "status": "done",
+      "updatedAt": 1797493052458,
       "loop": true,
       "loopDate": "12/17",
       "completedNote": null,
       "loopLog": [
-        "11/24"
+        "12/17"
       ],
-      "loopKey": "2026-11-23"
+      "loopKey": "2026-12-14",
+      "startedAt": "12/17",
+      "progressBefore": 0
     },
     {
       "id": 961,

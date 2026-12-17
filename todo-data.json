@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797479057013,
+  "savedAt": 1797489375490,
   "groups": [
     {
       "id": "g05",
@@ -7965,7 +7965,7 @@
     {
       "id": 1098,
       "title": "发第 2 篇：布置过程",
-      "detail": "拆箱/摆/翻车，白天窗边自然光",
+      "detail": "拆箱/摆/翻车，白天窗边自然光\n广角角落图，手写：「1㎡ 沙发角 · 圣诞版」。和第一篇同款手写字，做出系列感。",
       "day": "12/13",
       "endDay": null,
       "priority": "中",
@@ -7980,7 +7980,7 @@
       "groupId": "g16c",
       "status": "todo",
       "focusDate": "12/13",
-      "updatedAt": 1796719678006,
+      "updatedAt": 1797489375455,
       "completedNote": null,
       "progressBefore": 0
     },

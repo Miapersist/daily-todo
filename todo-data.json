@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797489375490,
+  "savedAt": 1797492956066,
   "groups": [
     {
       "id": "g05",
@@ -4703,16 +4703,18 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/4",
       "createdAt": "10/28",
       "startedAt": "10/28",
-      "progress": 0,
+      "progress": 100,
       "order": 2860,
       "groupId": "g08",
-      "status": "doing",
+      "status": "done",
       "_selected": false,
-      "updatedAt": 1795072852074
+      "updatedAt": 1797492956057,
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "id": 950,

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797493406501,
+  "savedAt": 1797493435292,
   "groups": [
     {
       "id": "g05",
@@ -8813,6 +8813,25 @@
       "groupId": "g12",
       "status": "todo",
       "updatedAt": 1797493314023
+    },
+    {
+      "id": 1138,
+      "title": "跟研发同步用户权限的实现",
+      "detail": "",
+      "day": "12/17",
+      "endDay": "12/17",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/17",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4440,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1797493435288
     }
   ],
   "notes": {},

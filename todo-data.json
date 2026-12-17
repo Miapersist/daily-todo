@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797479024750,
+  "savedAt": 1797479057013,
   "groups": [
     {
       "id": "g05",
@@ -8768,6 +8768,25 @@
       "groupId": "g15",
       "status": "todo",
       "updatedAt": 1797479024740
+    },
+    {
+      "id": 1134,
+      "title": "考虑记帐（至少是大笔开支切割好，不能是完整的4000用于记录）",
+      "detail": "",
+      "day": "12/17",
+      "endDay": "12/17",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/17",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4400,
+      "groupId": "g08",
+      "status": "todo",
+      "updatedAt": 1797479057006
     }
   ],
   "notes": {},

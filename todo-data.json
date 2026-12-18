@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797523215464,
+  "savedAt": 1797563900897,
   "groups": [
     {
       "id": "g05",
@@ -8662,7 +8662,7 @@
       "order": 4380,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1797436864779,
+      "updatedAt": 1797523215522,
       "cycleSkip": {
         "week": "2026-12-07",
         "days": [
@@ -8673,7 +8673,9 @@
       "id": 1130,
       "completedNote": null,
       "cycleFrom": 983,
-      "cycleWeek": "2026-12-14"
+      "cycleWeek": "2026-12-14",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-14"
     },
     {
       "title": "每周四中午前把用户权限进度发给项目经理 红梅",
@@ -8690,11 +8692,13 @@
       "order": 4380,
       "groupId": "g10",
       "status": "todo",
-      "updatedAt": 1797436864779,
+      "updatedAt": 1797523215522,
       "id": 1131,
       "completedNote": null,
       "cycleFrom": 1016,
-      "cycleWeek": "2026-12-14"
+      "cycleWeek": "2026-12-14",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-14"
     },
     {
       "title": "用户权限进度发给项目经理 红梅",
@@ -8823,15 +8827,17 @@
       "priority": "中",
       "type": "工作",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/17",
       "createdAt": "12/17",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "12/17",
+      "progress": 100,
       "order": 4440,
       "groupId": "g03",
-      "status": "todo",
-      "updatedAt": 1797493452137
+      "status": "done",
+      "updatedAt": 1797563900881,
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "id": 1139,
@@ -8865,7 +8871,7 @@
       "progress": 0,
       "order": 4460,
       "status": "todo",
-      "updatedAt": 1797493766059,
+      "updatedAt": 1797523215522,
       "groupId": "g07",
       "endDay": "12/17",
       "cycleSkip": {
@@ -8876,6 +8882,36 @@
         "flex": 0
       },
       "id": 1140,
+      "completedNote": null,
+      "cycleFrom": 979,
+      "cycleWeek": "2026-12-14",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-14"
+    },
+    {
+      "title": "运动（引体向上从0突破1）",
+      "detail": "羽毛球1次/引体向上12*4+居家运动项目3次/健身房1-2次\n重要目标：1、引体向上3个，当前悬吊最长53秒",
+      "day": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/18",
+      "progress": 0,
+      "order": 4470,
+      "status": "todo",
+      "updatedAt": 1797523215522,
+      "groupId": "g07",
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-23",
+        "days": [
+          "11/23"
+        ],
+        "flex": 0
+      },
+      "id": 1141,
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-14"

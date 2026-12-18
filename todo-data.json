@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797563900897,
+  "savedAt": 1797563921716,
   "groups": [
     {
       "id": "g05",
@@ -8915,6 +8915,25 @@
       "completedNote": null,
       "cycleFrom": 979,
       "cycleWeek": "2026-12-14"
+    },
+    {
+      "id": 1142,
+      "title": "补充上线资料（sit等）",
+      "detail": "",
+      "day": "12/18",
+      "endDay": "12/18",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/18",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4480,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1797563921708
     }
   ],
   "notes": {},

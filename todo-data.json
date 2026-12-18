@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797576311029,
+  "savedAt": 1797576333194,
   "groups": [
     {
       "id": "g05",
@@ -8936,6 +8936,25 @@
       "updatedAt": 1797576311013,
       "completedNote": null,
       "progressBefore": 0
+    },
+    {
+      "id": 1143,
+      "title": "市况联动-重新进行电池采购培训",
+      "detail": "",
+      "day": "12/18",
+      "endDay": "12/18",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/18",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4490,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1797576333186
     }
   ],
   "notes": {},

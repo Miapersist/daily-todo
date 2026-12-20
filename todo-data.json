@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797696015506,
+  "savedAt": 1797783479111,
   "groups": [
     {
       "id": "g05",
@@ -4370,7 +4370,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "",
-      "day": "12/20",
+      "day": "12/21",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4382,9 +4382,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1797696015421,
+      "updatedAt": 1797783478865,
       "loop": true,
-      "loopDate": "12/20",
+      "loopDate": "12/21",
       "completedNote": null
     },
     {
@@ -4526,7 +4526,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/20",
+      "day": "12/21",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4538,9 +4538,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1797696015421,
+      "updatedAt": 1797783478865,
       "loop": true,
-      "loopDate": "12/20",
+      "loopDate": "12/21",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4913,7 +4913,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/20",
+      "day": "12/21",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4924,9 +4924,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1797696015421,
+      "updatedAt": 1797783478865,
       "loop": true,
-      "loopDate": "12/20",
+      "loopDate": "12/21",
       "completedNote": null,
       "loopLog": [
         "12/17"
@@ -8972,7 +8972,7 @@
       "order": 4500,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1797611553814,
+      "updatedAt": 1797696015567,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",
@@ -8982,7 +8982,9 @@
       "id": 1144,
       "completedNote": null,
       "cycleFrom": 980,
-      "cycleWeek": "2026-12-14"
+      "cycleWeek": "2026-12-14",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-14"
     },
     {
       "id": 1145,

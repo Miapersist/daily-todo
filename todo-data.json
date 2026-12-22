@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797931843856,
+  "savedAt": 1797931866580,
   "groups": [
     {
       "id": "g05",
@@ -8852,7 +8852,7 @@
       "endDay": "12/21",
       "priority": "中",
       "type": "工作",
-      "blocking": null,
+      "blocking": "市况联动方案冲突",
       "completed": false,
       "completedAt": null,
       "createdAt": "12/17",
@@ -8860,8 +8860,8 @@
       "progress": 50,
       "order": 4450,
       "groupId": "g03",
-      "status": "todo",
-      "updatedAt": 1797931843847
+      "status": "block",
+      "updatedAt": 1797931866566
     },
     {
       "title": "运动（引体向上从0突破1）",

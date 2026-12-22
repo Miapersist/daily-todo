@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797931953286,
+  "savedAt": 1797931956191,
   "groups": [
     {
       "id": "g05",
@@ -279,9 +279,9 @@
       "name": "市况联动定价",
       "pri": "中",
       "note": "市况联动、定价单/报价单、IBOM、CE",
-      "collapsed": true,
+      "collapsed": false,
       "type": "工作",
-      "updatedAt": 1797909704702,
+      "updatedAt": 1797931953380,
       "goal": "",
       "doneDef": "",
       "due": "",

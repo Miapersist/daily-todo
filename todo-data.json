@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797870729128,
+  "savedAt": 1797909698364,
   "groups": [
     {
       "id": "g05",
@@ -378,7 +378,7 @@
       "note": "",
       "type": "生活",
       "collapsed": false,
-      "updatedAt": 1795146307955,
+      "updatedAt": 1797909698353,
       "goal": "",
       "doneDef": "",
       "due": "",
@@ -386,7 +386,8 @@
       "freq": 0,
       "mode": "p",
       "slots": [],
-      "completions": []
+      "completions": [],
+      "asLife": true
     }
   ],
   "tasks": [
@@ -9089,6 +9090,34 @@
       "id": 1148,
       "completedNote": null,
       "cycleFrom": 979,
+      "cycleWeek": "2026-12-21"
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/22",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/22",
+      "progress": 0,
+      "order": 4540,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1797870729172,
+      "cycleSkip": {
+        "week": "2026-12-07",
+        "days": [
+          "12/8"
+        ],
+        "flex": 0
+      },
+      "id": 1149,
+      "completedNote": null,
+      "cycleFrom": 983,
       "cycleWeek": "2026-12-21"
     }
   ],

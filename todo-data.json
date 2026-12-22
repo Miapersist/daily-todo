@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1797931966070,
+  "savedAt": 1797931969519,
   "groups": [
     {
       "id": "g05",
@@ -9025,16 +9025,18 @@
       "priority": "中",
       "type": "工作",
       "blocking": "研发负责人确认",
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/22",
       "createdAt": "12/19",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "12/19",
+      "progress": 100,
       "order": 4520,
       "groupId": "g03",
-      "status": "block",
-      "updatedAt": 1797931966065,
-      "blocked_by": "定清"
+      "status": "done",
+      "updatedAt": 1797931969514,
+      "blocked_by": "定清",
+      "completedNote": null,
+      "progressBefore": 0
     },
     {
       "title": "周一对车型变革项目、迭代项目、一体化项目更新周报、课题、进度、会议纪要更新",

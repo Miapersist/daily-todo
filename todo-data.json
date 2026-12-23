@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798017247395,
+  "savedAt": 1798017256183,
   "groups": [
     {
       "id": "g05",
@@ -5978,15 +5978,17 @@
       "priority": "中",
       "type": "个人",
       "blocking": null,
-      "completed": false,
-      "completedAt": null,
+      "completed": true,
+      "completedAt": "12/23",
       "createdAt": "11/17",
-      "startedAt": null,
-      "progress": 0,
+      "startedAt": "12/1",
+      "progress": 100,
       "order": 3500,
       "groupId": "g06",
-      "status": "todo",
-      "updatedAt": 1794901424411
+      "status": "done",
+      "updatedAt": 1798017255211,
+      "completedNote": "让ai检查了没问题",
+      "progressBefore": 0
     },
     {
       "title": "做健身记录工具（目的：引体向上破1）",

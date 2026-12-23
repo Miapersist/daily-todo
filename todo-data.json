@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798018204745,
+  "savedAt": 1798018246958,
   "groups": [
     {
       "id": "g05",
@@ -9214,6 +9214,27 @@
       "completedNote": null,
       "cycleFrom": 980,
       "cycleWeek": "2026-12-21"
+    },
+    {
+      "id": 1154,
+      "title": "跟进用户问题",
+      "detail": "",
+      "day": "12/23",
+      "endDay": "12/23",
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/23",
+      "startedAt": null,
+      "progress": 0,
+      "order": 4590,
+      "groupId": "g04",
+      "status": "todo",
+      "updatedAt": 1798018228059,
+      "loop": true,
+      "loopDate": "12/23"
     }
   ],
   "notes": {},

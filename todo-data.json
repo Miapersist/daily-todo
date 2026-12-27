@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798104499662,
+  "savedAt": 1798341675160,
   "groups": [
     {
       "id": "g05",
@@ -4371,7 +4371,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "",
-      "day": "12/24",
+      "day": "12/27",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4383,9 +4383,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1798046875100,
+      "updatedAt": 1798301043626,
       "loop": true,
-      "loopDate": "12/24",
+      "loopDate": "12/27",
       "completedNote": null
     },
     {
@@ -4527,7 +4527,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/24",
+      "day": "12/27",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4539,9 +4539,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1798046875100,
+      "updatedAt": 1798301043626,
       "loop": true,
-      "loopDate": "12/24",
+      "loopDate": "12/27",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4914,7 +4914,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/24",
+      "day": "12/27",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4925,9 +4925,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1798046875100,
+      "updatedAt": 1798301043626,
       "loop": true,
-      "loopDate": "12/24",
+      "loopDate": "12/27",
       "completedNote": null,
       "loopLog": [
         "12/17"
@@ -9221,7 +9221,7 @@
       "id": 1154,
       "title": "跟进用户问题",
       "detail": "",
-      "day": "12/24",
+      "day": "12/27",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -9232,9 +9232,9 @@
       "order": 4590,
       "groupId": "g04",
       "status": "todo",
-      "updatedAt": 1798046875100,
+      "updatedAt": 1798301043626,
       "loop": true,
-      "loopDate": "12/24",
+      "loopDate": "12/27",
       "completedNote": null
     },
     {
@@ -9252,7 +9252,7 @@
       "order": 4600,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1798046875218,
+      "updatedAt": 1798128746651,
       "cycleSkip": {
         "week": "2026-12-07",
         "days": [
@@ -9263,7 +9263,9 @@
       "id": 1155,
       "completedNote": null,
       "cycleFrom": 983,
-      "cycleWeek": "2026-12-21"
+      "cycleWeek": "2026-12-21",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-21"
     },
     {
       "title": "每周四中午前把用户权限进度发给项目经理 红梅",
@@ -9280,11 +9282,13 @@
       "order": 4600,
       "groupId": "g10",
       "status": "todo",
-      "updatedAt": 1798046875218,
+      "updatedAt": 1798128746651,
       "id": 1156,
       "completedNote": null,
       "cycleFrom": 1016,
-      "cycleWeek": "2026-12-21"
+      "cycleWeek": "2026-12-21",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-21"
     },
     {
       "title": "钉钉安全项目打卡",
@@ -9301,11 +9305,13 @@
       "order": 4600,
       "groupId": "g10",
       "status": "todo",
-      "updatedAt": 1798046875218,
+      "updatedAt": 1798128746651,
       "id": 1157,
       "completedNote": null,
       "cycleFrom": 1048,
-      "cycleWeek": "2026-12-21"
+      "cycleWeek": "2026-12-21",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-21"
     },
     {
       "title": "用户权限进度发给项目经理 红梅",
@@ -9322,11 +9328,41 @@
       "order": 4600,
       "groupId": "g03",
       "status": "todo",
-      "updatedAt": 1798046875218,
+      "updatedAt": 1798128746651,
       "id": 1158,
       "completedNote": null,
       "cycleFrom": 1072,
-      "cycleWeek": "2026-12-21"
+      "cycleWeek": "2026-12-21",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-21"
+    },
+    {
+      "title": "做健身记录工具（目的：引体向上破1）",
+      "detail": "4.训练方式不对，一直在低效率重复 •只吊杆（悬垂）：能练握力，但练不到向心拉动（往上拉的动作） • 弹力带引体高度太高：太省力，没刺激到接近极限的拉力 • 反向划船练太少：反向划船是引体前置王牌动作，很多人跳过 •动作幅度不全：只练半程，没练到从悬垂到下巴过杆完整发力",
+      "day": "12/26",
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/26",
+      "progress": 0,
+      "order": 4610,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1798301043699,
+      "endDay": null,
+      "cycleSkip": {
+        "week": "2026-11-16",
+        "days": [],
+        "flex": 1
+      },
+      "id": 1159,
+      "completedNote": null,
+      "cycleFrom": 980,
+      "cycleWeek": "2026-12-21",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-21"
     }
   ],
   "notes": {},

@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798450107554,
+  "savedAt": 1798502716856,
   "groups": [
     {
       "id": "g05",
@@ -4371,7 +4371,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "",
-      "day": "12/28",
+      "day": "12/29",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4383,9 +4383,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1798387230148,
+      "updatedAt": 1798473601014,
       "loop": true,
-      "loopDate": "12/28",
+      "loopDate": "12/29",
       "completedNote": null
     },
     {
@@ -4527,7 +4527,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/28",
+      "day": "12/29",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4539,9 +4539,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1798387230148,
+      "updatedAt": 1798473601014,
       "loop": true,
-      "loopDate": "12/28",
+      "loopDate": "12/29",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4914,7 +4914,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/28",
+      "day": "12/29",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4925,9 +4925,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1798387230148,
+      "updatedAt": 1798473601014,
       "loop": true,
-      "loopDate": "12/28",
+      "loopDate": "12/29",
       "completedNote": null,
       "loopLog": [
         "12/17"
@@ -9227,7 +9227,7 @@
       "id": 1154,
       "title": "跟进用户问题",
       "detail": "",
-      "day": "12/28",
+      "day": "12/29",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -9238,9 +9238,9 @@
       "order": 4590,
       "groupId": "g04",
       "status": "todo",
-      "updatedAt": 1798387230148,
+      "updatedAt": 1798473601014,
       "loop": true,
-      "loopDate": "12/28",
+      "loopDate": "12/29",
       "completedNote": null
     },
     {
@@ -9426,6 +9426,55 @@
       "id": 1161,
       "completedNote": null,
       "cycleFrom": 979,
+      "cycleWeek": "2026-12-28"
+    },
+    {
+      "title": "每个月月底检查一次钉钉、tsr的工时提报审批",
+      "detail": "",
+      "day": "12/29",
+      "priority": "高",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/29",
+      "progress": 0,
+      "order": 4630,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1798473601050,
+      "completedNote": null,
+      "endDay": null,
+      "id": 1162,
+      "cycleFrom": 962,
+      "cycleWeek": "2026-12-28"
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/29",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/29",
+      "progress": 0,
+      "order": 4630,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1798473601050,
+      "cycleSkip": {
+        "week": "2026-12-07",
+        "days": [
+          "12/8"
+        ],
+        "flex": 0
+      },
+      "id": 1163,
+      "completedNote": null,
+      "cycleFrom": 983,
       "cycleWeek": "2026-12-28"
     }
   ],

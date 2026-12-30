@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798647971653,
+  "savedAt": 1798647983453,
   "groups": [
     {
       "id": "g05",
@@ -9495,7 +9495,7 @@
       "order": 4640,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1798560046258,
+      "updatedAt": 1798647971709,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",
@@ -9505,6 +9505,78 @@
       "id": 1164,
       "completedNote": null,
       "cycleFrom": 980,
+      "cycleWeek": "2026-12-28",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-28"
+    },
+    {
+      "title": "obsidian的知识库结合小红书看到的产品搭建（maybe可以作为一个副业产品）",
+      "detail": "",
+      "day": "12/31",
+      "endDay": null,
+      "priority": "中",
+      "type": "个人",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/31",
+      "progress": 0,
+      "order": 4650,
+      "groupId": "g05",
+      "status": "todo",
+      "updatedAt": 1798647971709,
+      "cycleSkip": {
+        "week": "2026-12-07",
+        "days": [
+          "12/8"
+        ],
+        "flex": 0
+      },
+      "id": 1165,
+      "completedNote": null,
+      "cycleFrom": 983,
+      "cycleWeek": "2026-12-28"
+    },
+    {
+      "title": "每周四中午前把用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/31",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/31",
+      "progress": 0,
+      "order": 4650,
+      "groupId": "g10",
+      "status": "todo",
+      "updatedAt": 1798647971709,
+      "id": 1166,
+      "completedNote": null,
+      "cycleFrom": 1016,
+      "cycleWeek": "2026-12-28"
+    },
+    {
+      "title": "用户权限进度发给项目经理 红梅",
+      "detail": "",
+      "day": "12/31",
+      "endDay": null,
+      "priority": "中",
+      "type": "工作",
+      "blocking": null,
+      "completed": false,
+      "completedAt": null,
+      "createdAt": "12/31",
+      "progress": 0,
+      "order": 4650,
+      "groupId": "g03",
+      "status": "todo",
+      "updatedAt": 1798647971709,
+      "id": 1167,
+      "completedNote": null,
+      "cycleFrom": 1072,
       "cycleWeek": "2026-12-28"
     }
   ],

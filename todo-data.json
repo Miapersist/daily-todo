@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798647983453,
+  "savedAt": 1798733910585,
   "groups": [
     {
       "id": "g05",
@@ -4371,7 +4371,7 @@
       "id": 931,
       "title": "【研发内部】用户权限&报表研发跟进",
       "detail": "",
-      "day": "12/31",
+      "day": "1/1",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -4383,9 +4383,9 @@
       "status": "todo",
       "order": 2690,
       "_selected": false,
-      "updatedAt": 1798647971598,
+      "updatedAt": 1798733910407,
       "loop": true,
-      "loopDate": "12/31",
+      "loopDate": "1/1",
       "completedNote": null
     },
     {
@@ -4527,7 +4527,7 @@
       "id": 939,
       "title": "日会",
       "detail": "",
-      "day": "12/31",
+      "day": "1/1",
       "priority": "低",
       "type": "工作",
       "blocking": null,
@@ -4539,9 +4539,9 @@
       "groupId": "g03",
       "status": "todo",
       "_selected": false,
-      "updatedAt": 1798647971598,
+      "updatedAt": 1798733910407,
       "loop": true,
-      "loopDate": "12/31",
+      "loopDate": "1/1",
       "completedNote": null,
       "loopLog": [
         "11/18"
@@ -4914,7 +4914,7 @@
       "id": 960,
       "title": "【每日】早间新闻10min",
       "detail": "",
-      "day": "12/31",
+      "day": "1/1",
       "priority": "低",
       "type": "个人",
       "blocking": null,
@@ -4925,9 +4925,9 @@
       "order": 2980,
       "groupId": "g15",
       "status": "todo",
-      "updatedAt": 1798647971598,
+      "updatedAt": 1798733910407,
       "loop": true,
-      "loopDate": "12/31",
+      "loopDate": "1/1",
       "completedNote": null,
       "loopLog": [
         "12/17"
@@ -9227,7 +9227,7 @@
       "id": 1154,
       "title": "跟进用户问题",
       "detail": "",
-      "day": "12/31",
+      "day": "1/1",
       "priority": "中",
       "type": "工作",
       "blocking": null,
@@ -9238,9 +9238,9 @@
       "order": 4590,
       "groupId": "g04",
       "status": "todo",
-      "updatedAt": 1798647971598,
+      "updatedAt": 1798733910407,
       "loop": true,
-      "loopDate": "12/31",
+      "loopDate": "1/1",
       "completedNote": null
     },
     {

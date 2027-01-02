@@ -1,6 +1,6 @@
 {
   "v": 3,
-  "savedAt": 1798906637062,
+  "savedAt": 1798906641818,
   "groups": [
     {
       "id": "g05",
@@ -9593,7 +9593,7 @@
       "order": 4660,
       "groupId": "g05",
       "status": "todo",
-      "updatedAt": 1798821118976,
+      "updatedAt": 1798906637154,
       "endDay": null,
       "cycleSkip": {
         "week": "2026-11-16",
@@ -9603,7 +9603,9 @@
       "id": 1168,
       "completedNote": null,
       "cycleFrom": 980,
-      "cycleWeek": "2026-12-28"
+      "cycleWeek": "2026-12-28",
+      "cycleMissed": true,
+      "missedWeek": "2026-12-28"
     }
   ],
   "notes": {},
